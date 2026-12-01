@@ -1,0 +1,21 @@
+*.db
+*.sqlite
+*.sdlite3
+
+#Raw datasets
+raw_data/
+
+#python temporary files
+__pycache__/
+*.pyc
+
+#environments
+
+.venv/
+venv/
+.env
+
+#temporary files
+
+*.log
+.DS_Store
